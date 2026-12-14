@@ -10,7 +10,7 @@ import os
 import numpy as np
 import torchaudio
 
-API_TOKEN = "hf_bCyQaDloKfZVWJAgprgzKtuvHTTGZTLXK"
+API_TOKEN = "#"
 MODEL_ID = "Amrrs/wav2vec2-large-xlsr-53-tamil"
 SIGN_IMAGE_PATH = "tamil_alphabets"
 AUDIO_FILENAME = "output.wav"
